@@ -399,23 +399,6 @@ X-COURSE:Statistisk maskininlärning
 X-BASE-UID:67d0604a809beb768a12e80e@timeedit-arkiv
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261204T141500Z
-DTEND:20261204T160000Z
-UID:eef186403bed4a19a37c18dd.ae773b@timeedit-arkiv
-DTSTAMP:20261109T095125Z
-LAST-MODIFIED:20261109T095125Z
-URL:https://use.mazemap.com/?campusid=49&sharepoitype=identifier&sharepoi=
- %C3%85ngstr%C3%B6m-101195
-SUMMARY:IT4\, MasComScie\, MasDataAn1\, MasMat.FM1\, MasMat.TMS1\, MasVatt
- Tek2\, Statistisk maskininlärning.  \, Föreläsning
-LOCATION:Plats: 101195\, Heinz-Otto Kreiss\, Ångström
-DESCRIPTION:F8 \nKarta: https://use.mazemap.com/?campusid=49&sharepoitype=
- identifier&sharepoi=%C3%85ngstr%C3%B6m-101195\nID 4127939
-X-FEED:INDEK År 4 Schema
-X-COURSE:Statistisk maskininlärning
-X-BASE-UID:eef186403bed4a19a37c18dd@timeedit-arkiv
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261207T121500Z
 DTEND:20261207T140000Z
 UID:c8a259efe1026884b6f48e98.ae773b@timeedit-arkiv

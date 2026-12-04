@@ -961,37 +961,6 @@ X-COURSE:Artificiell intelligens för industriell analys
 X-BASE-UID:5e604b1bfd656db18c647928@timeedit-arkiv
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261204T141500Z
-DTEND:20261204T160000Z
-UID:eef186403bed4a19a37c18dd.fe7042@timeedit-arkiv
-DTSTAMP:20261109T095125Z
-LAST-MODIFIED:20261109T095125Z
-URL:https://use.mazemap.com/?campusid=49&sharepoitype=identifier&sharepoi=
- %C3%85ngstr%C3%B6m-101195
-SUMMARY:IT4\, MasComScie\, MasDataAn1\, MasMat.FM1\, MasMat.TMS1\, MasVatt
- Tek2\, Statistisk maskininlärning.  \, Föreläsning
-LOCATION:Plats: 101195\, Heinz-Otto Kreiss\, Ångström
-DESCRIPTION:F8 \nKarta: https://use.mazemap.com/?campusid=49&sharepoitype=
- identifier&sharepoi=%C3%85ngstr%C3%B6m-101195\nID 4127939
-X-FEED:INDEK År 4 Schema
-X-COURSE:Statistisk maskininlärning
-X-BASE-UID:eef186403bed4a19a37c18dd@timeedit-arkiv
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261204T141500Z
-DTEND:20261204T160000Z
-UID:efc18cc8cd6ecadbeefff1c0.fe7042@timeedit-arkiv
-DTSTAMP:20261109T095125Z
-LAST-MODIFIED:20261109T095125Z
-SUMMARY:I4.IAD\, Artificiell intelligens för industriell analys.  \, Lekt
- ion
-LOCATION:Plats: Via Zoom
-DESCRIPTION:L5 - Group B\nID 4143471
-X-FEED:INDEK År 4 Schema
-X-COURSE:Artificiell intelligens för industriell analys
-X-BASE-UID:efc18cc8cd6ecadbeefff1c0@timeedit-arkiv
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261207T091500Z
 DTEND:20261207T110000Z
 UID:fd9168d2d8b0ce91761373c7.fe7042@timeedit-arkiv
