@@ -184,28 +184,6 @@ X-COURSE:Databasteknik II
 X-BASE-UID:15df7efe57b364c4878d0325@timeedit-arkiv
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261208T121500Z
-DTEND:20261208T160000Z
-UID:b5dfc0436cce63570461f25b.2dcdfb@timeedit-arkiv
-DTSTAMP:20261109T095125Z
-LAST-MODIFIED:20261109T095125Z
-URL:https://use.mazemap.com/?campusid=49&sharepoitype=identifier&sharepoi=
- %C3%85ngstr%C3%B6m-10K1121
-SUMMARY:I4.IAD\, IT4\, MasComScie\, MasDataAn1\, MasIndAnalys2\, STS4.IT\,
-  X4.3\, Databasteknik II.  \, Laboration
-LOCATION:Plats: 10K1121\, Datorsal\, Ångström \nPlats: 10K1125\, Datorsa
- l\, Ångström \nPlats: 10K1201\, Datorsal\, Ångström \nPlats: 10K1205\
- , Datorsal\, Ångström
-DESCRIPTION:Karta: https://use.mazemap.com/?campusid=49&sharepoitype=ident
- ifier&sharepoi=%C3%85ngstr%C3%B6m-10K1121 \nKarta: https://link.mazemap.c
- om/6UoA9GV0 \nKarta: https://link.mazemap.com/1SNivutJ \nKarta: https://u
- se.mazemap.com/?campusid=49&sharepoitype=identifier&sharepoi=%C3%85ngstr%
- C3%B6m-10K1205\nID 4129533
-X-FEED:INDEK År 4 Schema
-X-COURSE:Databasteknik II
-X-BASE-UID:b5dfc0436cce63570461f25b@timeedit-arkiv
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261210T071500Z
 DTEND:20261210T110000Z
 UID:4a72aa0a345cc8819c1dcda5.2dcdfb@timeedit-arkiv
