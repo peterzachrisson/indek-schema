@@ -132,24 +132,6 @@ X-COURSE:Ledarskap i en global värld
 X-BASE-UID:fd9168d2d8b0ce91761373c7@timeedit-arkiv
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261209T091500Z
-DTEND:20261209T110000Z
-UID:1e1217a357b838f158b0bbc2.e711b4@timeedit-arkiv
-DTSTAMP:20261109T095125Z
-LAST-MODIFIED:20261109T095125Z
-URL:https://use.mazemap.com/#v=1&config=uu&campusid=49&search=%C3%85ngstr%
- C3%B6m%202002&zlevel=1&center=17.647455\,59.839254&zoom=18&sharepoitype=p
- oi&sharepoi=390487
-SUMMARY:I4\, MasILI1-2\, Ledarskap i en global värld.  \, Föreläsning
-LOCATION:Plats: 2001\, Ångström
-DESCRIPTION:F8 \nKarta: https://use.mazemap.com/#v=1&config=uu&campusid=49
- &search=%C3%85ngstr%C3%B6m%202002&zlevel=1&center=17.647455\,59.839254&zo
- om=18&sharepoitype=poi&sharepoi=390487\nID 4140559
-X-FEED:INDEK År 4 Schema
-X-COURSE:Ledarskap i en global värld
-X-BASE-UID:1e1217a357b838f158b0bbc2@timeedit-arkiv
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261215T091500Z
 DTEND:20261215T110000Z
 UID:211ba46675d2415aa1bdd769.e711b4@timeedit-arkiv
