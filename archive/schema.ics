@@ -1081,23 +1081,6 @@ X-COURSE:Databasteknik II
 X-BASE-UID:85d3e575998ffbd30ac8edf0@timeedit-arkiv
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261214T091500Z
-DTEND:20261214T110000Z
-UID:d03efb48a783b45894b0119f.fe7042@timeedit-arkiv
-DTSTAMP:20261109T095125Z
-LAST-MODIFIED:20261109T095125Z
-URL:https://use.mazemap.com/?campusid=49&sharepoitype=identifier&sharepoi=
- %C3%85ngstr%C3%B6m-101136
-SUMMARY:IT4\, MasComScie\, MasDataAn1\, MasMat.FM1\, MasMat.TMS1\, MasVatt
- Tek2\, Statistisk maskininlärning.  \, Lektion
-LOCATION:Plats: 101136\, Evelyn Sokolowski\, Ångström
-DESCRIPTION:Helpdesk \nKarta: https://use.mazemap.com/?campusid=49&sharepo
- itype=identifier&sharepoi=%C3%85ngstr%C3%B6m-101136\nID 4182815
-X-FEED:INDEK År 4 Schema
-X-COURSE:Statistisk maskininlärning
-X-BASE-UID:d03efb48a783b45894b0119f@timeedit-arkiv
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261215T091500Z
 DTEND:20261215T110000Z
 UID:211ba46675d2415aa1bdd769.fe7042@timeedit-arkiv
