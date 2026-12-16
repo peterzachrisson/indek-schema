@@ -221,21 +221,6 @@ X-COURSE:Databasteknik II
 X-BASE-UID:85d3e575998ffbd30ac8edf0@timeedit-arkiv
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261216T141500Z
-DTEND:20261216T160000Z
-UID:38e64c47e8572fc0cac21cbf.2dcdfb@timeedit-arkiv
-DTSTAMP:20261109T095125Z
-LAST-MODIFIED:20261109T095125Z
-URL:https://link.mazemap.com/ziRm5QjF
-SUMMARY:I4.IAD\, IT4\, MasComScie\, MasDataAn1\, MasIndAnalys2\, STS4.IT\,
-  X4.3\, Databasteknik II.  \, Föreläsning
-LOCATION:Plats: 10132\, Häggsalen\, Ångström
-DESCRIPTION:Karta: https://link.mazemap.com/ziRm5QjF\nID 4127997
-X-FEED:INDEK År 4 Schema
-X-COURSE:Databasteknik II
-X-BASE-UID:38e64c47e8572fc0cac21cbf@timeedit-arkiv
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20270104T070000Z
 DTEND:20270104T160000Z
 UID:0cf4d37fc6a2ba2877f7bad4.2dcdfb@timeedit-arkiv

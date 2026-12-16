@@ -1102,39 +1102,6 @@ X-COURSE:Statistisk maskininlärning
 X-BASE-UID:c585cb98f467e53a270b5542@timeedit-arkiv
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261216T121500Z
-DTEND:20261216T160000Z
-UID:e52f9a7d6e50967e35c8a2ef.fe7042@timeedit-arkiv
-DTSTAMP:20261109T095125Z
-LAST-MODIFIED:20261109T095125Z
-URL:https://use.mazemap.com/?campusid=49&sharepoitype=identifier&sharepoi=
- %C3%85ngstr%C3%B6m-101192
-SUMMARY:IT4\, MasComScie\, MasDataAn1\, MasMat.FM1\, MasMat.TMS1\, MasVatt
- Tek2\, Statistisk maskininlärning.  \, Laboration
-LOCATION:Plats: 101192\, Grupprum\, Ångström \nPlats: 11137\, Ångström
-DESCRIPTION:Lab3 \nKarta: https://use.mazemap.com/?campusid=49&sharepoityp
- e=identifier&sharepoi=%C3%85ngstr%C3%B6m-101192 \nKarta: https://link.maz
- emap.com/9k0ozy8o\nID 4247476
-X-FEED:INDEK År 4 Schema
-X-COURSE:Statistisk maskininlärning
-X-BASE-UID:e52f9a7d6e50967e35c8a2ef@timeedit-arkiv
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261216T141500Z
-DTEND:20261216T160000Z
-UID:38e64c47e8572fc0cac21cbf.fe7042@timeedit-arkiv
-DTSTAMP:20261109T095125Z
-LAST-MODIFIED:20261109T095125Z
-URL:https://link.mazemap.com/ziRm5QjF
-SUMMARY:I4.IAD\, IT4\, MasComScie\, MasDataAn1\, MasIndAnalys2\, STS4.IT\,
-  X4.3\, Databasteknik II.  \, Föreläsning
-LOCATION:Plats: 10132\, Häggsalen\, Ångström
-DESCRIPTION:Karta: https://link.mazemap.com/ziRm5QjF\nID 4127997
-X-FEED:INDEK År 4 Schema
-X-COURSE:Databasteknik II
-X-BASE-UID:38e64c47e8572fc0cac21cbf@timeedit-arkiv
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261218T080000Z
 DTEND:20261218T103000Z
 UID:a28e3fdde355af9b2c52e821.fe7042@timeedit-arkiv
