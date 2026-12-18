@@ -1102,20 +1102,6 @@ X-COURSE:Statistisk maskininlärning
 X-BASE-UID:c585cb98f467e53a270b5542@timeedit-arkiv
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261218T080000Z
-DTEND:20261218T103000Z
-UID:a28e3fdde355af9b2c52e821.fe7042@timeedit-arkiv
-DTSTAMP:20261123T235816Z
-LAST-MODIFIED:20261123T235816Z
-SUMMARY:I4.IAD\, MasILI1\, Artificiell intelligens för industriell analys
- .  \, Seminarium\, Obligatorisk
-LOCATION:Plats: Via Zoom
-DESCRIPTION:S4 - Group A\nID 4292441
-X-FEED:INDEK År 4 Schema
-X-COURSE:Artificiell intelligens för industriell analys
-X-BASE-UID:a28e3fdde355af9b2c52e821@timeedit-arkiv
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261218T110000Z
 DTEND:20261218T133000Z
 UID:70adf734517248f63198f82c.fe7042@timeedit-arkiv
