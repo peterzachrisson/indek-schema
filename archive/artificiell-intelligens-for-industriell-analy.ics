@@ -347,34 +347,6 @@ X-COURSE:Artificiell intelligens för industriell analys
 X-BASE-UID:1e61dce81614692714c163ac@timeedit-arkiv
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261221T080000Z
-DTEND:20261221T103000Z
-UID:51b8c7891bedb5b76f063184.adf6a5@timeedit-arkiv
-DTSTAMP:20261123T235816Z
-LAST-MODIFIED:20261123T235816Z
-SUMMARY:I4.IAD\, Artificiell intelligens för industriell analys.  \, Semi
- narium\, Obligatorisk
-LOCATION:Plats: Via Zoom
-DESCRIPTION:S4 - Group A\nID 4143475
-X-FEED:INDEK År 4 Schema
-X-COURSE:Artificiell intelligens för industriell analys
-X-BASE-UID:51b8c7891bedb5b76f063184@timeedit-arkiv
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261221T110000Z
-DTEND:20261221T133000Z
-UID:0bdabd969d0cdc7a1697fbd2.adf6a5@timeedit-arkiv
-DTSTAMP:20261123T235816Z
-LAST-MODIFIED:20261123T235816Z
-SUMMARY:I4.IAD\, Artificiell intelligens för industriell analys.  \, Semi
- narium\, Obligatorisk
-LOCATION:Plats: Via Zoom
-DESCRIPTION:S4 - Group B\nID 4143477
-X-FEED:INDEK År 4 Schema
-X-COURSE:Artificiell intelligens för industriell analys
-X-BASE-UID:0bdabd969d0cdc7a1697fbd2@timeedit-arkiv
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261221T133000Z
 DTEND:20261221T160000Z
 UID:c75f2fd7dd32051fb921fc0e.adf6a5@timeedit-arkiv
